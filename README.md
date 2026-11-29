@@ -84,3 +84,7 @@ pwsh -NoProfile -File tools\dev_check.ps1
 上游泰文說明見產品檔 [`README.th.md`](README.th.md)；本 fork 的公開入口只維護繁中與英文。
 
 貢獻本 fork 的維護骨架見 [`CONTRIBUTING.md`](CONTRIBUTING.md)。產品原則的實質改動請開到上游，**不要**把產品 PR 開到這個 fork。
+
+---
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/SanHsien)
