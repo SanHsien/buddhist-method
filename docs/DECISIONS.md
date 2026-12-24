@@ -156,3 +156,10 @@ name Buddhist principles」。把它做成要打指令才生效的語氣皮膚�
 | PR #2 Make the skill installable as a Claude Code plugin and through the Skills CLI（head `e7328c7`；新增 `.claude-plugin/{plugin,marketplace}.json`，改 `README.md`、`README.th.md`） | watch | 未合併。manifest 的 owner／homepage／repository 全指向 `nai0om`，`/plugin marketplace add nai0om/buddhist-method` 與 `npx skills add nai0om/buddhist-method` 安裝的是上游不是本 fork；在本 fork 預先放同名 marketplace 只會多一個來源不明的入口。README 改動屬上游產品說明，依本 fork 規則應在上游落地後翻進 `README.md`／`README.en.md`，`README.th.md` 跟隨上游。值得留意：新的「always active」指標區塊直接回應 `docs/SKILL-AB-2026-11-19.md` 觀察到的「不點名不自動觸發」，上游合併時優先翻譯 | head 或 state 漂移：合併則經 commit 軸審、翻譯安裝與 always-active 段、評估是否為本 fork 另開 manifest（owner 改 `SanHsien`）；以未合併關閉則重評 always-active 區塊是否單獨寫進本 fork README |
 
 **計數**：adopt 0／skip 0／defer 0／watch 2。無移植、無新測試，`FORK.md` 差異表不變。
+
+## 2026-12-25：上游 issue #4（縮短 SKILL.md description）不採用
+
+- **內容**：建議把 956 字元的 `description` 縮到 400 字以內，理由是提案者自己的環境設了 700 字上限，超過就只留技能名稱。
+- **決定**：不採用。956 字元沒有超過 Claude Code 技能 description 的 1024 字元上限；那個 700 字是提案者環境的設定。縮短會改變何時觸發，而本 repo 沒有觸發率測試可以證明縮短後一樣準。
+- **重審條件**：上游自己改了 description（會出現在 commit 軸），或維護者的環境開始因長度截掉它。
+- **水位**：issue 1 → 4；commit、PR 沒有新項目。
