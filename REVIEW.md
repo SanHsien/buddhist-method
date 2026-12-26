@@ -5,7 +5,7 @@
 - Remediation: overlay 初建 R-01～R-03 已在 tree；本輪把覆核 A-04 修掉（訪客導流）。A-01／A-02／A-03／A-05 維持不改。**不回貢**。
 - Upstream reviewed through: `745caa74ef27fce7c57cbdbf27af5add3de884d7`
 - Upstream watermarks: PR / issue `reviewed_pr_through` / `reviewed_issue_through` = **0**
-- Primary environment: Windows 11、PowerShell、Python 3.14（本機 gate 與 CI Windows job）；Ubuntu CI 補 3.9–3.14
+- Primary environment: Windows 11、PowerShell、Python 3.14；CI 在 Windows 跑 3.9 與 3.14
 - Status: 維護骨架可用。產品 `SKILL.md`、`references/` 未改寫。訪客導流已修。本輪 **不回貢**。本次僅自審（未跑跨模型二審）。
 
 ## 2026-11-02 依賴覆核補註

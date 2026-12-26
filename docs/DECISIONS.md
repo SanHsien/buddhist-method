@@ -163,3 +163,9 @@ name Buddhist principles」。把它做成要打指令才生效的語氣皮膚�
 - **決定**：不採用。956 字元沒有超過 Claude Code 技能 description 的 1024 字元上限；那個 700 字是提案者環境的設定。縮短會改變何時觸發，而本 repo 沒有觸發率測試可以證明縮短後一樣準。
 - **重審條件**：上游自己改了 description（會出現在 commit 軸），或維護者的環境開始因長度截掉它。
 - **水位**：issue 1 → 4；commit、PR 沒有新項目。
+
+## 2026-12-26：CI 只在 Windows 跑
+
+維護者只使用 Windows（2026-12-22 決定不維護 macOS 與 Linux）。Linux 測試矩陣已移除，Windows 用最低版 Python 3.9 與最新版 3.14 各跑一次 `tools/dev_check.ps1`；中間版本不再逐一測。上面或下面仍提到 Ubuntu 的舊決定只供追溯。CodeQL、上游檢查與相依檢查留在 Linux runner，因為它們與平台無關。
+
+**重審條件**：要在 Linux 或 macOS 上實際使用時。
